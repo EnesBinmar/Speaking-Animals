@@ -1,0 +1,8095 @@
+fileFormatVersion: 2
+guid: b2f1cc2fc4d5b414ba8a88bf11e54dc4
+AssetOrigin:
+  serializedVersion: 1
+  productId: 430490
+  packageName: Little Monsters - Character Pack 01
+  packageVersion: 1.0.0
+  assetPath: Assets/RubysGameStudio/Monster Atelier/Little Monsters/Character Pack
+    1/Source/cat/cat-atlas-v4.png
+  uploadId: 1053994
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5001727804457443896
+    second: cat-atlas-v4_0
+  - first:
+      213: 3517347088549163111
+    second: cat-atlas-v4_1
+  - first:
+      213: 3227834058423941429
+    second: cat-atlas-v4_2
+  - first:
+      213: -5422039951090795511
+    second: cat-atlas-v4_3
+  - first:
+      213: 3708609627484816028
+    second: cat-atlas-v4_4
+  - first:
+      213: 8030499724141186428
+    second: cat-atlas-v4_5
+  - first:
+      213: -276193116518068352
+    second: cat-atlas-v4_6
+  - first:
+      213: -2828419674498689506
+    second: cat-atlas-v4_7
+  - first:
+      213: 7094617738633998144
+    second: cat-atlas-v4_8
+  - first:
+      213: 6552343247409373539
+    second: cat-atlas-v4_9
+  - first:
+      213: -3560613386142153038
+    second: cat-atlas-v4_10
+  - first:
+      213: 6826841276148101171
+    second: cat-atlas-v4_11
+  - first:
+      213: -4018963040100553439
+    second: cat-atlas-v4_12
+  - first:
+      213: 9061119119839539904
+    second: cat-atlas-v4_13
+  - first:
+      213: -1686251893268581663
+    second: cat-atlas-v4_14
+  - first:
+      213: -6961847005330050985
+    second: cat-atlas-v4_15
+  - first:
+      213: 4365210825072072280
+    second: cat-atlas-v4_16
+  - first:
+      213: 7736607365102419841
+    second: cat-atlas-v4_17
+  - first:
+      213: -6415271929225199162
+    second: cat-atlas-v4_18
+  - first:
+      213: 4305895603742912134
+    second: cat-atlas-v4_19
+  - first:
+      213: -224914691658631314
+    second: cat-atlas-v4_20
+  - first:
+      213: -7635225247072410324
+    second: cat-atlas-v4_21
+  - first:
+      213: -2934583984383879923
+    second: cat-atlas-v4_22
+  - first:
+      213: 6998463604236803479
+    second: cat-atlas-v4_23
+  - first:
+      213: -8532473516043254028
+    second: cat-atlas-v4_24
+  - first:
+      213: 6729346245731454017
+    second: cat-atlas-v4_25
+  - first:
+      213: -4250103245201601028
+    second: cat-atlas-v4_26
+  - first:
+      213: -7156908631075201358
+    second: cat-atlas-v4_27
+  - first:
+      213: -1090503427297536328
+    second: cat-atlas-v4_28
+  - first:
+      213: -9217310785020111290
+    second: cat-atlas-v4_29
+  - first:
+      213: 2643712536434793139
+    second: cat-atlas-v4_30
+  - first:
+      213: -4787354542271872758
+    second: cat-atlas-v4_31
+  - first:
+      213: 6875548547807027988
+    second: cat-atlas-v4_32
+  - first:
+      213: -7662715916384562978
+    second: cat-atlas-v4_33
+  - first:
+      213: 8060824533087893521
+    second: cat-atlas-v4_34
+  - first:
+      213: -6534161337922788461
+    second: cat-atlas-v4_35
+  - first:
+      213: 1365065576103463367
+    second: cat-atlas-v4_36
+  - first:
+      213: -848611312604272208
+    second: cat-atlas-v4_37
+  - first:
+      213: -4934041229039263488
+    second: cat-atlas-v4_38
+  - first:
+      213: -286259195255896415
+    second: cat-atlas-v4_39
+  - first:
+      213: 7688009411832679887
+    second: cat-atlas-v4_40
+  - first:
+      213: 6161429327943850680
+    second: cat-atlas-v4_41
+  - first:
+      213: -6843170121316802480
+    second: cat-atlas-v4_42
+  - first:
+      213: -3891765895265870044
+    second: cat-atlas-v4_43
+  - first:
+      213: 3881322439674594431
+    second: cat-atlas-v4_44
+  - first:
+      213: -4521140640277091387
+    second: cat-atlas-v4_45
+  - first:
+      213: 4994488378104196712
+    second: cat-atlas-v4_46
+  - first:
+      213: 8956549038407351516
+    second: cat-atlas-v4_47
+  - first:
+      213: -2243917718443027452
+    second: cat-atlas-v4_48
+  - first:
+      213: 5224111135712384949
+    second: cat-atlas-v4_49
+  - first:
+      213: 1769593228162193375
+    second: cat-atlas-v4_50
+  - first:
+      213: -5333093134172695754
+    second: cat-atlas-v4_51
+  - first:
+      213: 5979531972643729667
+    second: cat-atlas-v4_52
+  - first:
+      213: -5414578330602157272
+    second: cat-atlas-v4_53
+  - first:
+      213: -6083721778043796315
+    second: cat-atlas-v4_54
+  - first:
+      213: 7466302955363121841
+    second: cat-atlas-v4_55
+  - first:
+      213: -6665359930738649820
+    second: cat-atlas-v4_56
+  - first:
+      213: 2189847787701191729
+    second: cat-atlas-v4_57
+  - first:
+      213: 1373590015328502706
+    second: cat-atlas-v4_58
+  - first:
+      213: -1313222926723164952
+    second: cat-atlas-v4_59
+  - first:
+      213: -4966191774399161489
+    second: cat-atlas-v4_60
+  - first:
+      213: -8146181350888676007
+    second: cat-atlas-v4_61
+  - first:
+      213: -8904045271081144071
+    second: cat-atlas-v4_62
+  - first:
+      213: -8276839016352520127
+    second: cat-atlas-v4_63
+  - first:
+      213: -5614961359735159431
+    second: cat-atlas-v4_64
+  - first:
+      213: 8089944854663788747
+    second: cat-atlas-v4_65
+  - first:
+      213: 5226155307817970012
+    second: cat-atlas-v4_66
+  - first:
+      213: 6781126831724677503
+    second: cat-atlas-v4_67
+  - first:
+      213: -4941910405725390011
+    second: cat-atlas-v4_68
+  - first:
+      213: -4371302755160166984
+    second: cat-atlas-v4_69
+  - first:
+      213: 8605144622825935618
+    second: cat-atlas-v4_70
+  - first:
+      213: 665650972460349739
+    second: cat-atlas-v4_71
+  - first:
+      213: -7778764472365588968
+    second: cat-atlas-v4_72
+  - first:
+      213: -912457173597657448
+    second: cat-atlas-v4_73
+  - first:
+      213: -1004021330507416137
+    second: cat-atlas-v4_74
+  - first:
+      213: 7210980155611201916
+    second: cat-atlas-v4_75
+  - first:
+      213: -1192855538726689396
+    second: cat-atlas-v4_76
+  - first:
+      213: -8640205941120106567
+    second: cat-atlas-v4_77
+  - first:
+      213: 1975162979956360709
+    second: cat-atlas-v4_78
+  - first:
+      213: -5797728426951830749
+    second: cat-atlas-v4_79
+  - first:
+      213: -8416885811889952172
+    second: cat-atlas-v4_80
+  - first:
+      213: -804372502219927387
+    second: cat-atlas-v4_81
+  - first:
+      213: 3990428333641218814
+    second: cat-atlas-v4_82
+  - first:
+      213: -1629453923440425303
+    second: cat-atlas-v4_83
+  - first:
+      213: 2173288240166618461
+    second: cat-atlas-v4_84
+  - first:
+      213: 7998332245772243711
+    second: cat-atlas-v4_85
+  - first:
+      213: 7981967584383200134
+    second: cat-atlas-v4_86
+  - first:
+      213: -8379886566979026196
+    second: cat-atlas-v4_87
+  - first:
+      213: 7880944571646191818
+    second: cat-atlas-v4_88
+  - first:
+      213: 2743065221017806244
+    second: cat-atlas-v4_89
+  - first:
+      213: -2980640891275905128
+    second: cat-atlas-v4_90
+  - first:
+      213: -990077589660520401
+    second: cat-atlas-v4_91
+  - first:
+      213: -6249053523892268825
+    second: cat-atlas-v4_92
+  - first:
+      213: 167779234849055002
+    second: cat-atlas-v4_93
+  - first:
+      213: -7186967743649059734
+    second: cat-atlas-v4_94
+  - first:
+      213: 2040550369036075174
+    second: cat-atlas-v4_95
+  - first:
+      213: 7171668335226936884
+    second: cat-atlas-v4_96
+  - first:
+      213: 8395782129976065633
+    second: cat-atlas-v4_97
+  - first:
+      213: -3294763862243602676
+    second: cat-atlas-v4_98
+  - first:
+      213: -5942792223512426312
+    second: cat-atlas-v4_99
+  - first:
+      213: 4252938184593842637
+    second: cat-atlas-v4_100
+  - first:
+      213: 5269884759515067139
+    second: cat-atlas-v4_101
+  - first:
+      213: -6145479321838617684
+    second: cat-atlas-v4_102
+  - first:
+      213: -6915435318603742526
+    second: cat-atlas-v4_103
+  - first:
+      213: -2681912126838277025
+    second: cat-atlas-v4_104
+  - first:
+      213: -5051360498756041405
+    second: cat-atlas-v4_105
+  - first:
+      213: 8128126601663447343
+    second: cat-atlas-v4_106
+  - first:
+      213: 3554808594132077318
+    second: cat-atlas-v4_107
+  - first:
+      213: 5106826327226894429
+    second: cat-atlas-v4_108
+  - first:
+      213: 3578709955848487444
+    second: cat-atlas-v4_109
+  - first:
+      213: -4076046668775851848
+    second: cat-atlas-v4_110
+  - first:
+      213: -1023576435532495101
+    second: cat-atlas-v4_111
+  - first:
+      213: 5311366735049892484
+    second: cat-atlas-v4_112
+  - first:
+      213: 6700911906886258677
+    second: cat-atlas-v4_113
+  - first:
+      213: -3532668878295417283
+    second: cat-atlas-v4_114
+  - first:
+      213: 1871983346285571948
+    second: cat-atlas-v4_115
+  - first:
+      213: 5561896033579255807
+    second: cat-atlas-v4_116
+  - first:
+      213: 3085127233096540080
+    second: cat-atlas-v4_117
+  - first:
+      213: -2024529876789214410
+    second: cat-atlas-v4_118
+  - first:
+      213: 1139577522987256003
+    second: cat-atlas-v4_119
+  - first:
+      213: 7385706114546626892
+    second: cat-atlas-v4_120
+  - first:
+      213: -357606337338973373
+    second: cat-atlas-v4_121
+  - first:
+      213: -3645001354259385246
+    second: cat-atlas-v4_122
+  - first:
+      213: -739020376249047669
+    second: cat-atlas-v4_123
+  - first:
+      213: 1064012587156904817
+    second: cat-atlas-v4_124
+  - first:
+      213: 2391221943316051753
+    second: cat-atlas-v4_125
+  - first:
+      213: 7053932212498160368
+    second: cat-atlas-v4_126
+  - first:
+      213: -2868234934370388308
+    second: cat-atlas-v4_127
+  - first:
+      213: -4333636867960285002
+    second: cat-atlas-v4_128
+  - first:
+      213: 397444008556402209
+    second: cat-atlas-v4_129
+  - first:
+      213: 911774109188522569
+    second: cat-atlas-v4_130
+  - first:
+      213: 8340893629954787002
+    second: cat-atlas-v4_131
+  - first:
+      213: -7715906542632014281
+    second: cat-atlas-v4_132
+  - first:
+      213: -8872241156923572823
+    second: cat-atlas-v4_133
+  - first:
+      213: -7472455912944316797
+    second: cat-atlas-v4_134
+  - first:
+      213: -1864330624106539488
+    second: cat-atlas-v4_135
+  - first:
+      213: -1753344478773170182
+    second: cat-atlas-v4_136
+  - first:
+      213: -5937741933152802654
+    second: cat-atlas-v4_137
+  - first:
+      213: -4505135806536303400
+    second: cat-atlas-v4_138
+  - first:
+      213: -1741646082022400274
+    second: cat-atlas-v4_139
+  - first:
+      213: -9210847416372121743
+    second: cat-atlas-v4_140
+  - first:
+      213: 3303437637862907081
+    second: cat-atlas-v4_141
+  - first:
+      213: -9067355118279718639
+    second: cat-atlas-v4_142
+  - first:
+      213: -1533785938117559112
+    second: cat-atlas-v4_143
+  - first:
+      213: 1352527096449314721
+    second: cat-atlas-v4_144
+  - first:
+      213: -4075450301021577524
+    second: cat-atlas-v4_145
+  - first:
+      213: 1809974075927119892
+    second: cat-atlas-v4_146
+  - first:
+      213: 3974603234148256932
+    second: cat-atlas-v4_147
+  - first:
+      213: 8608318188055776306
+    second: cat-atlas-v4_148
+  - first:
+      213: -3495363263104709876
+    second: cat-atlas-v4_149
+  - first:
+      213: 5048104531725516880
+    second: cat-atlas-v4_150
+  - first:
+      213: 2659831339097941926
+    second: cat-atlas-v4_151
+  - first:
+      213: 5331018454404992561
+    second: cat-atlas-v4_152
+  - first:
+      213: -749047601806943858
+    second: cat-atlas-v4_153
+  - first:
+      213: -4038262127957676597
+    second: cat-atlas-v4_154
+  - first:
+      213: -960745521871703296
+    second: cat-atlas-v4_155
+  - first:
+      213: -936917617027533160
+    second: cat-atlas-v4_156
+  - first:
+      213: -4166728866059267372
+    second: cat-atlas-v4_157
+  - first:
+      213: -1627161442249207292
+    second: cat-atlas-v4_158
+  - first:
+      213: 982162735962944259
+    second: cat-atlas-v4_159
+  - first:
+      213: 8990068736041782795
+    second: cat-atlas-v4_160
+  - first:
+      213: -7211118518077342902
+    second: cat-atlas-v4_161
+  - first:
+      213: 4396343701012075048
+    second: cat-atlas-v4_162
+  - first:
+      213: -7075467927102064929
+    second: cat-atlas-v4_163
+  - first:
+      213: -6756829613628633734
+    second: cat-atlas-v4_164
+  - first:
+      213: -2096871474623446756
+    second: cat-atlas-v4_165
+  - first:
+      213: -4372803711623821202
+    second: cat-atlas-v4_166
+  - first:
+      213: -254542387905534500
+    second: cat-atlas-v4_167
+  - first:
+      213: -7196541472740607542
+    second: cat-atlas-v4_168
+  - first:
+      213: -332017135592653897
+    second: cat-atlas-v4_169
+  - first:
+      213: 7337376238335418051
+    second: cat-atlas-v4_170
+  - first:
+      213: -1752783028968907757
+    second: cat-atlas-v4_171
+  - first:
+      213: -3108771874329881495
+    second: cat-atlas-v4_172
+  - first:
+      213: -6976767484843273128
+    second: cat-atlas-v4_173
+  - first:
+      213: 1769822843158476445
+    second: cat-atlas-v4_174
+  - first:
+      213: -4960567758494624210
+    second: cat-atlas-v4_175
+  - first:
+      213: 6226672482716878359
+    second: cat-atlas-v4_176
+  - first:
+      213: -263051202872246102
+    second: cat-atlas-v4_177
+  - first:
+      213: 1536324965183230839
+    second: cat-atlas-v4_178
+  - first:
+      213: -5679870307735331784
+    second: cat-atlas-v4_179
+  - first:
+      213: 4878175287742132250
+    second: cat-atlas-v4_180
+  - first:
+      213: -2280192132572080993
+    second: cat-atlas-v4_181
+  - first:
+      213: -2563546263115429079
+    second: cat-atlas-v4_182
+  - first:
+      213: -1360840514848458879
+    second: cat-atlas-v4_183
+  - first:
+      213: -210794873207973573
+    second: cat-atlas-v4_184
+  - first:
+      213: -4251002262154539366
+    second: cat-atlas-v4_185
+  - first:
+      213: 9165094645629289419
+    second: cat-atlas-v4_186
+  - first:
+      213: 4570691455179095262
+    second: cat-atlas-v4_187
+  - first:
+      213: -8875073352554392177
+    second: cat-atlas-v4_188
+  - first:
+      213: -7208596661589329199
+    second: cat-atlas-v4_189
+  - first:
+      213: -3516019998308119016
+    second: cat-atlas-v4_190
+  - first:
+      213: -903469851528909610
+    second: cat-atlas-v4_191
+  - first:
+      213: 7109858156857591291
+    second: cat-atlas-v4_192
+  - first:
+      213: 1386552022305310452
+    second: cat-atlas-v4_193
+  - first:
+      213: -8987713224997586846
+    second: cat-atlas-v4_194
+  - first:
+      213: 4258768099094108378
+    second: cat-atlas-v4_195
+  - first:
+      213: -393665219342227696
+    second: cat-atlas-v4_196
+  - first:
+      213: 6451897486360722709
+    second: cat-atlas-v4_197
+  - first:
+      213: -6030902236994864480
+    second: cat-atlas-v4_198
+  - first:
+      213: -8202330583644561291
+    second: cat-atlas-v4_199
+  - first:
+      213: 1138493326800769194
+    second: cat-atlas-v4_200
+  - first:
+      213: 8513658983301177527
+    second: cat-atlas-v4_201
+  - first:
+      213: -8819476275291869371
+    second: cat-atlas-v4_202
+  - first:
+      213: 8560015736304614767
+    second: cat-atlas-v4_203
+  - first:
+      213: -1831572685395172255
+    second: cat-atlas-v4_204
+  - first:
+      213: 5213641974983213312
+    second: cat-atlas-v4_205
+  - first:
+      213: 832577405950246050
+    second: cat-atlas-v4_206
+  - first:
+      213: -3998117974997626293
+    second: cat-atlas-v4_207
+  - first:
+      213: -7278089227050929499
+    second: cat-atlas-v4_208
+  - first:
+      213: 5920931722020242015
+    second: cat-atlas-v4_209
+  - first:
+      213: 8244101943060794896
+    second: cat-atlas-v4_210
+  - first:
+      213: -5327700759867922458
+    second: cat-atlas-v4_211
+  - first:
+      213: 1943907482461901595
+    second: cat-atlas-v4_212
+  - first:
+      213: 7115994508574487175
+    second: cat-atlas-v4_213
+  - first:
+      213: 8704986890228914007
+    second: cat-atlas-v4_214
+  - first:
+      213: 6911475642782040187
+    second: cat-atlas-v4_215
+  - first:
+      213: 6208345910147519715
+    second: cat-atlas-v4_216
+  - first:
+      213: 5264352996776979476
+    second: cat-atlas-v4_217
+  - first:
+      213: 6310629318056174893
+    second: cat-atlas-v4_218
+  - first:
+      213: 2521862091453028262
+    second: cat-atlas-v4_219
+  - first:
+      213: -5381515078737516398
+    second: cat-atlas-v4_220
+  - first:
+      213: -1407730287473322687
+    second: cat-atlas-v4_221
+  - first:
+      213: -7191381912506186948
+    second: cat-atlas-v4_222
+  - first:
+      213: 7152632205756352421
+    second: cat-atlas-v4_223
+  - first:
+      213: -6352655123587922136
+    second: cat-atlas-v4_224
+  - first:
+      213: 7423823166893780352
+    second: cat-atlas-v4_225
+  - first:
+      213: -2714387535195043260
+    second: cat-atlas-v4_226
+  - first:
+      213: -4094508659577718217
+    second: cat-atlas-v4_227
+  - first:
+      213: -7181734049654773279
+    second: cat-atlas-v4_228
+  - first:
+      213: 2129415543466193800
+    second: cat-atlas-v4_229
+  - first:
+      213: 6467204976963588245
+    second: cat-atlas-v4_230
+  - first:
+      213: -144085419388095457
+    second: cat-atlas-v4_231
+  - first:
+      213: 8387953485197699685
+    second: cat-atlas-v4_232
+  - first:
+      213: -7105474763149057573
+    second: cat-atlas-v4_233
+  - first:
+      213: -6994450018005610674
+    second: cat-atlas-v4_234
+  - first:
+      213: 7657290366666562079
+    second: cat-atlas-v4_235
+  - first:
+      213: -4243842786606172791
+    second: cat-atlas-v4_236
+  - first:
+      213: -440982338347546824
+    second: cat-atlas-v4_237
+  - first:
+      213: 6431214203276539487
+    second: cat-atlas-v4_238
+  - first:
+      213: 6150821139795319121
+    second: cat-atlas-v4_239
+  - first:
+      213: -6004348400284962143
+    second: cat-atlas-v4_240
+  - first:
+      213: 4890968498558449097
+    second: cat-atlas-v4_241
+  - first:
+      213: 3874130641381316240
+    second: cat-atlas-v4_242
+  - first:
+      213: -9021202840115630689
+    second: cat-atlas-v4_243
+  - first:
+      213: -7552310283961069019
+    second: cat-atlas-v4_244
+  - first:
+      213: -2945592756488088676
+    second: cat-atlas-v4_245
+  - first:
+      213: 2733205041862642400
+    second: cat-atlas-v4_246
+  - first:
+      213: 42612381683603597
+    second: cat-atlas-v4_247
+  - first:
+      213: -1303487284780004374
+    second: cat-atlas-v4_248
+  - first:
+      213: -2524866005076792617
+    second: cat-atlas-v4_249
+  - first:
+      213: 6743120710180510447
+    second: cat-atlas-v4_250
+  - first:
+      213: 7584170221047040555
+    second: cat-atlas-v4_251
+  - first:
+      213: 8826783500647093219
+    second: cat-atlas-v4_252
+  - first:
+      213: 3322863689296782248
+    second: cat-atlas-v4_253
+  - first:
+      213: 894545564808279839
+    second: cat-atlas-v4_254
+  - first:
+      213: -6556512699795889689
+    second: cat-atlas-v4_255
+  - first:
+      213: -5517084544314052751
+    second: cat-atlas-v4_256
+  - first:
+      213: 213618257549450024
+    second: cat-atlas-v4_257
+  - first:
+      213: -5554469908738394820
+    second: cat-atlas-v4_258
+  - first:
+      213: 7321882331410432641
+    second: cat-atlas-v4_259
+  - first:
+      213: -2599953260288954120
+    second: cat-atlas-v4_260
+  - first:
+      213: 4199165520290382178
+    second: cat-atlas-v4_261
+  - first:
+      213: 4931352466671715284
+    second: cat-atlas-v4_262
+  - first:
+      213: -2966610138425615090
+    second: cat-atlas-v4_263
+  - first:
+      213: -5181726895413900196
+    second: cat-atlas-v4_264
+  - first:
+      213: -3432680833821256954
+    second: cat-atlas-v4_265
+  - first:
+      213: 3999397702971044042
+    second: cat-atlas-v4_266
+  - first:
+      213: -2507176988417366976
+    second: cat-atlas-v4_267
+  - first:
+      213: 4353281246592760376
+    second: cat-atlas-v4_268
+  - first:
+      213: 6895017988552298559
+    second: cat-atlas-v4_269
+  - first:
+      213: -496943411078033208
+    second: cat-atlas-v4_270
+  - first:
+      213: -8373979603175897271
+    second: cat-atlas-v4_271
+  - first:
+      213: 1757205161140988351
+    second: cat-atlas-v4_272
+  - first:
+      213: 7960217306943607172
+    second: cat-atlas-v4_273
+  - first:
+      213: 4047797533191480704
+    second: cat-atlas-v4_274
+  - first:
+      213: -1696149631393701501
+    second: cat-atlas-v4_275
+  - first:
+      213: 1772602091498314419
+    second: cat-atlas-v4_276
+  - first:
+      213: -2702114068924023970
+    second: cat-atlas-v4_277
+  - first:
+      213: -3357948440364782593
+    second: cat-atlas-v4_278
+  - first:
+      213: 1948639293172789085
+    second: cat-atlas-v4_279
+  - first:
+      213: 890953587188040627
+    second: cat-atlas-v4_280
+  - first:
+      213: -9052417657560378653
+    second: cat-atlas-v4_281
+  - first:
+      213: -6071055845266327528
+    second: cat-atlas-v4_282
+  - first:
+      213: -6012555034996345769
+    second: cat-atlas-v4_283
+  - first:
+      213: -3528196093119029443
+    second: cat-atlas-v4_284
+  - first:
+      213: 942085050734008083
+    second: cat-atlas-v4_285
+  - first:
+      213: 3877861635037387406
+    second: cat-atlas-v4_286
+  - first:
+      213: 5531538204987320585
+    second: cat-atlas-v4_287
+  - first:
+      213: -1417170744027193457
+    second: cat-atlas-v4_288
+  - first:
+      213: 4684579366255110413
+    second: cat-atlas-v4_289
+  - first:
+      213: -7695186537415237737
+    second: cat-atlas-v4_290
+  - first:
+      213: -3263936314327667449
+    second: cat-atlas-v4_291
+  - first:
+      213: -4402189274025290666
+    second: cat-atlas-v4_292
+  - first:
+      213: -2888488256915092912
+    second: cat-atlas-v4_293
+  - first:
+      213: 6695244338141384050
+    second: cat-atlas-v4_294
+  - first:
+      213: 4588883024465800773
+    second: cat-atlas-v4_295
+  - first:
+      213: 6331022376255051943
+    second: cat-atlas-v4_296
+  - first:
+      213: 6543601050205278304
+    second: cat-atlas-v4_297
+  - first:
+      213: -650433216432711187
+    second: cat-atlas-v4_298
+  - first:
+      213: -3788468042415490716
+    second: cat-atlas-v4_299
+  - first:
+      213: 3105137278197179833
+    second: cat-atlas-v4_300
+  - first:
+      213: -2362438805097683632
+    second: cat-atlas-v4_301
+  - first:
+      213: -5355800294998309772
+    second: cat-atlas-v4_302
+  - first:
+      213: -4878393333640442622
+    second: cat-atlas-v4_303
+  - first:
+      213: 5111671529295853866
+    second: cat-atlas-v4_304
+  - first:
+      213: 4902702080933738132
+    second: cat-atlas-v4_305
+  - first:
+      213: 8279835648135931476
+    second: cat-atlas-v4_306
+  - first:
+      213: -276463935611017470
+    second: cat-atlas-v4_307
+  - first:
+      213: -50698844501107519
+    second: cat-atlas-v4_308
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cat-atlas-v4_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 2280
+        width: 164
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c9a22cf9ff7205439d254c81031f169
+      internalID: -1235904827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_1
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 2280
+        width: 183
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b3e394740df1b4ca0789960d5329fa
+      internalID: -360910336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_2
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 2406
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2567bdae11c679b4c9f78e17ae5ceac2
+      internalID: 1666596589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_3
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 2280
+        width: 178
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 244c73e57cdf369448c450b6d3ad42ea
+      internalID: -486139804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_4
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 2280
+        width: 164
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f08311f583a1a9e4484ac8fbd320162e
+      internalID: -588552126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_5
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 2280
+        width: 173
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad769533f6235eb48a09694f4e15bc75
+      internalID: 1459491545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_6
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 2392
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63083a20a97cb0d41b9447c432555bdf
+      internalID: 1262695298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_7
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2280
+        width: 146
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8241ffb833158b441b927bc925bc74d6
+      internalID: 1579791652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_8
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 2378
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e7cb3252a1be5f45a1e1a2134d9e30a
+      internalID: 1547768493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_9
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 2286
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f029b8c97f37fc419d9edf29cc9fc6e
+      internalID: -730569624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_10
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 2281
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f03a6f72eba9644db3cf39cc90d0ea0
+      internalID: 2116212171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_11
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 2298
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ed737ce5eb32b4dba27c8dca95c479
+      internalID: 1415864451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_12
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 2282
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76cdf45fa7e8029489ca796a342b8724
+      internalID: 449214482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1960
+        width: 158
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d60bb4bcfddbee4c8078939e601f757
+      internalID: -63454422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_14
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 2129
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8c8a6c78c43c0f41b14266fbf4cfe54
+      internalID: -432685686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_15
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 2131
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00880ec12a1a50541a4419595b30191a
+      internalID: -1839081494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_16
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 1960
+        width: 164
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67f7ee932016c3f4bac6b31bd871ae95
+      internalID: 847801910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_17
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 2137
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb14b11099f754743a4ff7cbbf38bdd6
+      internalID: 997161841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_18
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1982
+        width: 179
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc4a06dbe706484a96e7acf35674728
+      internalID: -1125215801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_19
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 2113
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478ae74d8d87fdc458f61a25b3a14ba6
+      internalID: 565745998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_20
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 1960
+        width: 176
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a5ffb7cfe1460b46b765c65db6bd330
+      internalID: 1433329300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_21
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 2124
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f2bff0179e4344ea10c82ac9c6b17c
+      internalID: 889514390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_22
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 2119
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cd5313a81d39bc4d95897ec3fd7f618
+      internalID: -267001041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_23
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 1960
+        width: 161
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89c833c3558b9b4fa21acd76ec4319b
+      internalID: -1975390246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_24
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1964
+        width: 163
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c904cd48b5828a49903c689280d0c6a
+      internalID: -120879741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_25
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 2126
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd5ff96de3c975f4d94fdb718685fa2b
+      internalID: -1595974548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_26
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 2117
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a0090d1f2d50634989cec3e2caf4f1b
+      internalID: 1786387381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_27
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 2104
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33df7b9d0ae94684794e0c0731be6657
+      internalID: -606810945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_28
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 2090
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb99405444cf64745ad7ab0fa34f7135
+      internalID: -781497879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_29
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 2103
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a6e5819ea544544f8396f474b263f1d
+      internalID: 1042656882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_30
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 2097
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a1895c1403a6b44ac9e548f47c1200
+      internalID: 1818996555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_31
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 2062
+        width: 15
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38daf1c20986cd44789f63da4a13b99d
+      internalID: 1181698680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_32
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 2076
+        width: 4
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1bd81544f3be1488974a0a28a72ffb
+      internalID: -2004835190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_33
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 2066
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a9c6b1078ad4f49871e89da2056ae6
+      internalID: -719911951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_34
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 2082
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5ab21b0b8375b458fcba73e5fb064e
+      internalID: -952725815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_35
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 2067
+        width: 4
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 196fc0c98e7e0a7419d5085cabc3e41e
+      internalID: -1588828518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_36
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 2047
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e02515d183c731a45b6eed43875bc028
+      internalID: -341337761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_37
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 2062
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed4c6888ec51b64288aedf65c12de51
+      internalID: -1773136955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_38
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 2052
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157d6cae70ce3634abd426f4cda9964b
+      internalID: -643015020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_39
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 1987
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d4cd8b10d50804438c3ca0cfff08c82
+      internalID: 749311177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_40
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1964
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b539a9999443884aaa2d2e5a61fedb5
+      internalID: 762541252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_41
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1640
+        width: 168
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f692818d6e7cb4e919d6133e275564
+      internalID: 1959388003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_42
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 1640
+        width: 193
+        height: 189
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19d991c4aa9f3804db734f946f944497
+      internalID: -289620152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_43
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1639
+        width: 174
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f666eccbe32d5f442b85d8642e917531
+      internalID: -596129363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_44
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 1824
+        width: 20
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bff39f22a8d87ff40800b30d274c8586
+      internalID: 1474020495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_45
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1798
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae6b9b93789c86740a98d27c1acdd9e3
+      internalID: 982342956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_46
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 1640
+        width: 172
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f082c8438a4b1ac4a8929af57217dedf
+      internalID: 1972902918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_47
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 1826
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d45637af664d9ba44bce9ff7e41d3a62
+      internalID: 705151813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_48
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 1794
+        width: 4
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396b3a423717de546acf7e19fe8e6508
+      internalID: -1962978555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_49
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 1797
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d33a46adb0469d34b85751c9af2cebc1
+      internalID: 682994711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_50
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1640
+        width: 192
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824b61ea1eeb6164ea65046f6a2a47c5
+      internalID: 530337433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_51
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1640
+        width: 168
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3f5694cb9559474eae16f5e75763a8f
+      internalID: -566498445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_52
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1768
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d265d1da9b6e844ab55945e9f45b517
+      internalID: -2120729876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_53
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 1748
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8337856145b75540b6f0a42ff62f011
+      internalID: 1798282737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_54
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1747
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c656b42239253342a60b433c66798f5
+      internalID: 2075776841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_55
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 1707
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366f1564f41de9147b2fcd7be9cf07e2
+      internalID: 1564526605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_56
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 1665
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 683ca71062ddeec45b6875d3275f22c6
+      internalID: -1760222037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_57
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1666
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86320d08f641e1a4398385b76a9e192f
+      internalID: -782811538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_58
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1650
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 547a1728713945e44815b426efcd51c3
+      internalID: -987524052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_59
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 1642
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b0d7389a7ca98b41a40ba4ad82b699d
+      internalID: 38082721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_60
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1645
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f1eaf04b15e35b41a01d33779c158ac
+      internalID: -1495518309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_61
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1320
+        width: 164
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 137ccbff7a2740346b6d5081c5b9de0d
+      internalID: -2016532600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_62
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 1326
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1658b92f45f837247a3b5a39fc6242ec
+      internalID: 254645525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_63
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1323
+        width: 164
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4538bd78db28e4484145405598fcd9
+      internalID: 1906584230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_64
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 1326
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d53c9e290ff9fe46ab02a1057855421
+      internalID: -137392104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_65
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 1320
+        width: 164
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7008464d5d3054a43975fa7b59652fd6
+      internalID: -2020825868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_66
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 1327
+        width: 5
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e9645a482097147b0a9ed920025741
+      internalID: -1051731646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_67
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1330
+        width: 4
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7e6fb694e2f2fa47b4d46aafc766b32
+      internalID: 1083841148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_68
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1323
+        width: 164
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950f1dbcb3dc751499dc994ca14057ac
+      internalID: -1711664599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_69
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 1326
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 117f818332b66ff469aa2874f25db327
+      internalID: 1663647263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_70
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 1320
+        width: 164
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dec9d1dcaa6f0a48b163642156061e7
+      internalID: 523849883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_71
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 1326
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5e95cc29866a58448c559d2eb092ac5
+      internalID: -1856682591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_72
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1323
+        width: 164
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01011f68b54483a4ea7498f152ed3783
+      internalID: 1479682312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_73
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1326
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 980ba1689d9ec614f80c0732c32b51e8
+      internalID: 240612395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_74
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 1323
+        width: 164
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acdf405a21cfa8a40a3bb5d360e7143e
+      internalID: -201145354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_75
+      rect:
+        serializedVersion: 2
+        x: 2147
+        y: 1327
+        width: 5
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06949a2085c3dbf42b9011ce7a3516bc
+      internalID: -1376512443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_76
+      rect:
+        serializedVersion: 2
+        x: 2152
+        y: 1330
+        width: 4
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3cca4b6e45bd07478f04592473ddc2e
+      internalID: -1599006670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_77
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 1323
+        width: 164
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1314f0b885356d74ab2fdd3a2cc4bf35
+      internalID: -762751523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_78
+      rect:
+        serializedVersion: 2
+        x: 2465
+        y: 1326
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a159f107bcf6ff34c9eabd733f7d8471
+      internalID: -1676106122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_79
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1004
+        width: 152
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79d0e83eb4fcd97419e3040f4310df4a
+      internalID: -199453687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_80
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 984
+        width: 175
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6108ed97c85f3ab4b9256d66695273d2
+      internalID: -516739797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_81
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1000
+        width: 160
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c401de7cd4563514ea88ac59ad9e205d
+      internalID: 57471885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_82
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 1000
+        width: 176
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3418e4a21abe01438198d1539ba4d82
+      internalID: 1072306258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_83
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 990
+        width: 185
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df0c119ab160324ea695f4562ea06c8
+      internalID: 1821666271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_84
+      rect:
+        serializedVersion: 2
+        x: 1654
+        y: 994
+        width: 170
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e13885aa74c5314a8e873e64dd5021a
+      internalID: 1677188985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_85
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1154
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85fe8da8ee0ae2e4ca14faaf0c782099
+      internalID: 424709194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_86
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1048
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fa96a182a52c3242aa1053af90b8a1d
+      internalID: -1232260382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_87
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1040
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed14804055853d04c9d638f5d37330a9
+      internalID: -1185547182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_88
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 1060
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7505f9b3216dae348963c981bb8cf2f9
+      internalID: -613465694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_89
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 1048
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a673b243d3489154da3e674671e04ecb
+      internalID: -1408698127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_90
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 977
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e26df7e0cff137e4c9dbc8d41ac91750
+      internalID: -1934997369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_91
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 980
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4347f91524c570479c7977abeb15c42
+      internalID: -1895646751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_92
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 984
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c37e9c53f3f3df54e9977eb51fd10e6b
+      internalID: 1246623364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_93
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 685
+        width: 193
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37ce8dde1c2e4554eb9c5a02a1e784cf
+      internalID: -1380113222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_94
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 842
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bca2a0f693115448b80a23993dcb5db
+      internalID: -518075298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_95
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 840
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eccc77608200954da44625b068ad389
+      internalID: 256535411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_96
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 853
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28c85f411f38ece42a7d521109a4cf4f
+      internalID: 2095964665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_97
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 686
+        width: 177
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21ee933ed6cf18a4ba752c6348bb345e
+      internalID: -1130608972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_98
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 686
+        width: 197
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb09269d5b94ea4085275e3ce73b49c
+      internalID: 234033365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_99
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 686
+        width: 194
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa99b44b69054794fa2a97bfb7b80b3d
+      internalID: -828034627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_100
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 848
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec87d7ef2ef8ac240ba18c1f4c704843
+      internalID: 1063906400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_101
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 826
+        width: 18
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 578402a9ee1af384bb6fd261202694c6
+      internalID: -1306361846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_102
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 853
+        width: 4
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbe4bf4367fc6334ea2d35441097edf0
+      internalID: 639810413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_103
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 668
+        width: 183
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 043fa4e219160c44da54c556fd761d88
+      internalID: -1345742545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_104
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 680
+        width: 162
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c43719d03ebd6044a616989ecab2cb0
+      internalID: 345483860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_105
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 820
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b46d4a67c21a72e459033664f534512a
+      internalID: 1564154037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_106
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 826
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1fce47350e8e424595e5503a7c5b8fd
+      internalID: 666252415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_107
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 826
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98495903ad7a2ec4b8721506cb51918a
+      internalID: 1271160180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_108
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 828
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec1bd388e3e0ef04aa046930ecf9dd05
+      internalID: 742258644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_109
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 803
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deba4ad47207a864b9a91d7d2d661960
+      internalID: -188007749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_110
+      rect:
+        serializedVersion: 2
+        x: 1521
+        y: 814
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30b78073e5b10c941aea300e3fb33ce6
+      internalID: 761375559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_111
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 820
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35b740a9f8cf2d444acd732c2cb35a80
+      internalID: 716576398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_112
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 821
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e94adbf840458394aa18923f12c1e072
+      internalID: -1158810159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_113
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 816
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68587dabea5e05949b5e2945df67bdcd
+      internalID: -1331028744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_114
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 806
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38253ac80c743f14786050ada12849fc
+      internalID: -1316248682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_115
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 815
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b1e2ef9c861c5544bece194c55256f9
+      internalID: 407372181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_116
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 812
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93b1d57d7d2caea489390766445f0380
+      internalID: 1723036974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_117
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 808
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfe6ab47f8cba0842a49d85e56f15dec
+      internalID: -2048062129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_118
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 799
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fba7e69067583040b30d322c5a2c3ea
+      internalID: -153007703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_119
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 799
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e67a1ed1e95f74a882bc02be42a94f
+      internalID: -52318227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_120
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 727
+        width: 4
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a017035a97acd4478091051a900a238
+      internalID: 43084782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_121
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 718
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d0fc7e1c5ab5a54aad8e0ad59a11278
+      internalID: 1909709183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_122
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 340
+        width: 220
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc544c32785f2c847a5131218e50fd57
+      internalID: -250236257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_123
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 339
+        width: 219
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d3c29c1f304eb4b8b2032b11823714
+      internalID: -1939775698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_124
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 337
+        width: 173
+        height: 219
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83de0cc99bda8414a8bd15470206cc71
+      internalID: 1987052827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_125
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 540
+        width: 57
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d5e670c2f1cbb1429f983a217979033
+      internalID: -1053258073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_126
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 534
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b5279f61e4294b4581733923c0995c9
+      internalID: 1559974647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_127
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 512
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7449788d0f0bc584e8e0b08044b8ce47
+      internalID: 1304629161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_128
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 539
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b32522c4d37693548a7dceb100ee637e
+      internalID: 1029057610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_129
+      rect:
+        serializedVersion: 2
+        x: 1755
+        y: 540
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0fbff04e7aadcb4598913e176af3534
+      internalID: -1139928063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_130
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 533
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68ed942789da25042962db2e8b4fdbc6
+      internalID: -682127388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_131
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 547
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6635678229abbfa46a936ca85a17a1a4
+      internalID: -983382649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_132
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 545
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54aeac25823e236489c7db27ed07f4bd
+      internalID: 1212258807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_133
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 336
+        width: 212
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7491e8328c31b2d45baf6af3af86883b
+      internalID: 21211744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_134
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 518
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23d588fcd5ec4054496184c9864ee811
+      internalID: 994801179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_135
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 535
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2861a63986fc551409522dc217b4e762
+      internalID: 683454307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_136
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 336
+        width: 213
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ecd7d3a92d08e4296ae6a77694d12d
+      internalID: 1206122678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_137
+      rect:
+        serializedVersion: 2
+        x: 2375
+        y: 551
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fcd12b868bd5bc4fad2ba515e6af7ce
+      internalID: -1740027987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_138
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 523
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a95a870bbd33585458dfaeaee25e75ce
+      internalID: 1822319774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_139
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 336
+        width: 183
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f331eef7293d1438ab1aeef035a076
+      internalID: -1672585952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_140
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 521
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5b89db8217b07c418a7fecd555d7b95
+      internalID: -1969572524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_141
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 336
+        width: 217
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0fa88bb05ccd9b4895ffaf132a3f45d
+      internalID: -379840867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_142
+      rect:
+        serializedVersion: 2
+        x: 1497
+        y: 530
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28e32f6174f55b49a4f9da5b75321e2
+      internalID: -1797488168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_143
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 527
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 211bca862821c8e4fab0f6dd68512981
+      internalID: -1244988483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_144
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 522
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa974e3dfe5b22b4889f5955056fd5fc
+      internalID: 44142292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_145
+      rect:
+        serializedVersion: 2
+        x: 1791
+        y: 534
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48ab9fd078e2141499783de2f58cafa8
+      internalID: -593666967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_146
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 503
+        width: 37
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94677bbecc4521b4bbee260fad30f2f6
+      internalID: 173644764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_147
+      rect:
+        serializedVersion: 2
+        x: 2038
+        y: 538
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43775b73652f6ce43a0751442ac16a8f
+      internalID: 2090379767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_148
+      rect:
+        serializedVersion: 2
+        x: 2119
+        y: 531
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e67958b753db65c41b4f0d588edfb3ae
+      internalID: 628841238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_149
+      rect:
+        serializedVersion: 2
+        x: 2351
+        y: 532
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f047806bfe1f5042834b5ee1449befb
+      internalID: -1364616420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_150
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 534
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b91697d103681b42bf4c5055f0330cf
+      internalID: -717676517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_151
+      rect:
+        serializedVersion: 2
+        x: 2408
+        y: 533
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f40f86ab99eb464b9e0c7726892ad21
+      internalID: -107858360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_152
+      rect:
+        serializedVersion: 2
+        x: 2434
+        y: 536
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80a26f3300bcb5b4b8c20518ae8c1135
+      internalID: 2071760013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_153
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 506
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427caaabd4ce10242929f097bc215d08
+      internalID: 1541752992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_154
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 514
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 560c4526fcccf6f41bc7ce07d858a144
+      internalID: -682979338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_155
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 336
+        width: 186
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0d3efa8a65d8246a349e065c1c260f
+      internalID: 2068927794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_156
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 487
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd57f1b34b88c76449eb123f0c33df87
+      internalID: -1244573661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_157
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 487
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39d803c08757a8b4889d05554ac9a24d
+      internalID: 889098219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_158
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 503
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a9caa8aa0b2a194f8d93788e1ff27c9
+      internalID: 1968903666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_159
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 480
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f3c81282cfba564e99deb7b7e745d49
+      internalID: 645258148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_160
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 487
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efd986c6394d14b48baf1ffdb349d2d1
+      internalID: 290756750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_161
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 482
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 945f101717b8dc841b43f815ffd1f37f
+      internalID: -1715589506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_162
+      rect:
+        serializedVersion: 2
+        x: 2173
+        y: 441
+        width: 11
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36957695a735d514ebcd7ac0bafc1114
+      internalID: -1064542064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_163
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 481
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a69a2de4966fd3a4692381c33da2ba9b
+      internalID: -1003851370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_164
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 429
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50b32727a8e40c4db81e75503eea734
+      internalID: -1345685600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_165
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 469
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 578c6a4b4c1bbe040802e5a9a078d4ac
+      internalID: 130410743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_166
+      rect:
+        serializedVersion: 2
+        x: 2293
+        y: 445
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2c4470308d3a7b4191af6ab662ee608
+      internalID: -1669499016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_167
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 451
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2753b498883d0b64a898baee06fdfd5e
+      internalID: 479607024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_168
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 442
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcf7f8c9177de1d4799cda9c4365424f
+      internalID: -771637801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_169
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 439
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6438c7528b435064a85a9d538fc33c11
+      internalID: 47416156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_170
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 437
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e4eb011447818d4aa378f5d761c9f8d
+      internalID: -1335254770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_171
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 450
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 275079e4f44893c45b2b481c2d05be53
+      internalID: -743640138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_172
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 463
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ffc0d5fba46a204081aaa6eed94c4b4
+      internalID: 1985122776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_173
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 442
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a104e7973af117d4f9ad5699da3921a5
+      internalID: 1037030679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_174
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 438
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9105e43e1ecaad24dba166ff9c8b30e4
+      internalID: -193421028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_175
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 433
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8197fd23525c79142bf7bddf36f2982c
+      internalID: 2122148652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_176
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 435
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97cf9418815d15a45ae8f862d3eedde1
+      internalID: 891788977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_177
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 436
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3a863272986ede45a126d0d42749b4f
+      internalID: 62140131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_178
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 430
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6987bc898d5a77a49bd39c758c689d6f
+      internalID: -1306033277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_179
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 422
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e651b2a7dfe814692a36e7c0cad915
+      internalID: -369669643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_180
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 402
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ead460f090e3814083158a829edd584
+      internalID: -1051060126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_181
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 404
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 621eff48d7f3bee47b3feebee203cdd5
+      internalID: 2053839726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_182
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 407
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d463d19d752cc645a6dd0582d66013f
+      internalID: -456860853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_183
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 390
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a6ba195d488444899907c2ab58eaab
+      internalID: 2057651231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_184
+      rect:
+        serializedVersion: 2
+        x: 2300
+        y: 407
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbfe9af61aa9516498451dadaf667588
+      internalID: 1735515623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_185
+      rect:
+        serializedVersion: 2
+        x: 2484
+        y: 409
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a289d178801e9c54b81f71947401fba7
+      internalID: 1195900498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_186
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 382
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c01f933b1ec354e4ba0c756fc57898b9
+      internalID: 1310830486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_187
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 392
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ccd30bfcc151f243b7fcf06458f2dea
+      internalID: -674903167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_188
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 389
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917dc5a5476719b47919111d657eefe8
+      internalID: -167611980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_189
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 382
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f722fcdc653874c995c0f79cc27775
+      internalID: 58329033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_190
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 384
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93d22c13ca2ec0419431480278e061e
+      internalID: 820808821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_191
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 374
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc245ca7c3d12a745a813ced309d5fb7
+      internalID: -1288341303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_192
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 349
+        width: 45
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef660dab25edef14198e74af7cd77c2d
+      internalID: 698691958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_193
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 372
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c666f71d5145b40856e2c88029e886
+      internalID: 485439966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_194
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 342
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a13183252c5fc3146b8668eed77ca16c
+      internalID: -2106179885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_195
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 370
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e3ef4dd59659940bc6aba91bb681d0
+      internalID: -147546991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_196
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 389
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43f7bbf74dfca8c44ba72f1f236fcc08
+      internalID: -1570608378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_197
+      rect:
+        serializedVersion: 2
+        x: 2174
+        y: 383
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bbfff58d9dc5144793a7749d3e58097
+      internalID: -405730501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_198
+      rect:
+        serializedVersion: 2
+        x: 2294
+        y: 394
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a362063f31b6c44d981bd2efca9a713
+      internalID: 1714054140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_199
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 365
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c88b18f2bd023b47a282a1b2c6bd22e
+      internalID: -466833311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_200
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 363
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f4158af0763814a962142284d63e13
+      internalID: -2100384779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_201
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 339
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd04fa3c4c7b0540812ef928d9d5b07
+      internalID: -2146265077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_202
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 350
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c99bfd7d60e36f47a454f5c4578be53
+      internalID: 1723458600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_203
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 351
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baadf1c632be9fd408108959711666f2
+      internalID: -258116741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_204
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 336
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eadf5866e4b1564487d9ee0d2d7ead9
+      internalID: 1817597541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_205
+      rect:
+        serializedVersion: 2
+        x: 2086
+        y: 348
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08dd5bd2e79b6ef498a9555ea7e17081
+      internalID: -417281191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_206
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 337
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1893698e124bb51469d49f7760c66a20
+      internalID: -1293510748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_207
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 336
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc21a7b88fff80d4eb79695a2792f8d9
+      internalID: -490788993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_208
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 340
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3332802770a308543867cee8a3ec4279
+      internalID: -563907443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_209
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 340
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d404c68f6fbd2a4bb8c830c97ed9dcd
+      internalID: -428295541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_210
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 336
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4005e2995e36d4c4b8325a3f49bfff36
+      internalID: -2128970486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_211
+      rect:
+        serializedVersion: 2
+        x: 2060
+        y: 336
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00090c48ca97a014183eddb0bf6e06be
+      internalID: -37991326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_212
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 16
+        width: 221
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e104a6ad3995ba34ebbd177d9ddee1b0
+      internalID: -1057106630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_213
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 233
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf6e764667fd7b14b90db8133263eb89
+      internalID: 581601910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_214
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 229
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2dec6f88e2803e4dbbfe2cb3749d7b7
+      internalID: 785575197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_215
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 16
+        width: 211
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54e87b063b2111c4387beab47fc7a2e6
+      internalID: -1376502654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_216
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 189
+        width: 79
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe0c32e743bc188469328e3316ca8b1b
+      internalID: 502779256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_217
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 234
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79e0dcabda5b811429200abd6b678191
+      internalID: -1686307302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_218
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 229
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21c328406b05b084b8f54aa4f4066555
+      internalID: -1462785484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_219
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 230
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0976d132e4110ec4cac41d29295518ba
+      internalID: -264262736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_220
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 16
+        width: 194
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90d13d13d8d8dc142ad4e4de8d02cc9a
+      internalID: -1224575830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_221
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 196
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0993b72e1af32a44b3e263baa656564
+      internalID: 342197507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_222
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 229
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33ebc0da69f499841b3439a04a4ebaf7
+      internalID: -2141705176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_223
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 229
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3883e57190803454fa765a54527b3a58
+      internalID: -1025611776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_224
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 181
+        width: 48
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 017b6df0bacb855479cf0e019e379d50
+      internalID: 851817697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_225
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 191
+        width: 43
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67508713b065648429fbd6a7720bcb84
+      internalID: 1323037856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_226
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 18
+        width: 218
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966d55e1cdf22ee4e827bc7fb055f534
+      internalID: -530084428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_227
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 16
+        width: 211
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b49ce25f9e4b5444db516f8996eed337
+      internalID: 501449822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_228
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 16
+        width: 210
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf0dd353c04dd845b773ca780a8890a
+      internalID: -1425740574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_229
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 220
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ef991c0116f5cd429db788c3e22289d
+      internalID: 1908653567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_230
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 220
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24acb73260e675a479fe85fc14eb0034
+      internalID: -1004008386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_231
+      rect:
+        serializedVersion: 2
+        x: 2062
+        y: 220
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6d334bdd96fc54d863939d40730421
+      internalID: 2112800925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_232
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 216
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae2c852e9e896a048adf5b369c33c64d
+      internalID: 1072099634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_233
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 170
+        width: 29
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8c730c489553a44b9031c0b6395e0bf
+      internalID: 453803477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_234
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 184
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99076a3a4f1d5d14da9735ad47647fe4
+      internalID: 603204580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_235
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 16
+        width: 217
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 074a62f9906f5b0468fc1a02e33d283e
+      internalID: -35089223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_236
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 202
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6515a6479b39254a9e5cd6a75fa6d2d
+      internalID: -1354966532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_237
+      rect:
+        serializedVersion: 2
+        x: 2068
+        y: 201
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c030d00a97785fd489fa15cb8b9ff4f3
+      internalID: -1947470499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_238
+      rect:
+        serializedVersion: 2
+        x: 2273
+        y: 16
+        width: 219
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b1cd6efcaa8a404f80903de87047c2f
+      internalID: 1743246858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_239
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 162
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ded0be3e8a0241418a7670c239ad95f
+      internalID: 661566744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_240
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 174
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e6dbe5030e85146bd72d0beb9e173d
+      internalID: 52102226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_241
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 168
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b726f518365d9c64da09d2f4a9b600f5
+      internalID: 1903515031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_242
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 140
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d9540a7eed0b346a86f88da9e6d881
+      internalID: -1318505384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_243
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 159
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63e28fbc2f3e43c4b89d8b35f310e0f1
+      internalID: -770859564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_244
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 157
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad75b31db38d10a458894e8f76836309
+      internalID: -1704490825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_245
+      rect:
+        serializedVersion: 2
+        x: 2272
+        y: 158
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0a9f388fb8a8db4b9b0982a58dddf43
+      internalID: 1736717418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_246
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 129
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df7ebd27126d1dc48b608178bc031a76
+      internalID: 1801277931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_247
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 124
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a343579db8c0c499bca4af8ebf270a
+      internalID: -1945677536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_248
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 146
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b40859d04e6e44da88d1d43f66e961
+      internalID: 1423338676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_249
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 142
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e2604c1e9fb65244bc4be63f9a7a1f5
+      internalID: -1109805790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_250
+      rect:
+        serializedVersion: 2
+        x: 1959
+        y: 145
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2282ec83ee3e315409e3f05880e7f03b
+      internalID: 137775564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_251
+      rect:
+        serializedVersion: 2
+        x: 2273
+        y: 132
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ce866a1fa301624a90f264e934c9449
+      internalID: 599089884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_252
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 145
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ecf67454a7d4f49ba211d377b97626
+      internalID: -2106231811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_253
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 123
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d75d4a9d9515cd4590b43117db71348
+      internalID: -486743181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_254
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 41
+        width: 25
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e77dc9c6833d14090f115c5fdc27e8
+      internalID: -2052116052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_255
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 110
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4149f5555ee37664aa39326da29db9ca
+      internalID: 1746609457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_256
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 125
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f281fcd14954b4287325eadf3c21fa
+      internalID: -1896602876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_257
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 112
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 885f6d1b0b1d9a74f9c72666f0e01667
+      internalID: -1919610316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_258
+      rect:
+        serializedVersion: 2
+        x: 2481
+        y: 127
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99999fa368c272049ba5a24b1a91140e
+      internalID: 1423341543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_259
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 104
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba25ddc09a6ebe94ba90b5eb331e296c
+      internalID: -1702571886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_260
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 99
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9b7769cc57bff94795d431a87ad9910
+      internalID: 504347142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_261
+      rect:
+        serializedVersion: 2
+        x: 1833
+        y: 113
+        width: 4
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74d5a8fc12fb75d47a4f71cb3c686008
+      internalID: -2011389422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_262
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 93
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c0d5631cc583284d9a4e515bb2a8c2b
+      internalID: 858118469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_263
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 91
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd1ea8856a8fa744b3582e134be3fac
+      internalID: -331683533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_264
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 89
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb04cd3744ce22d428e4be2c06675e04
+      internalID: 909091064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_265
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 86
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75a6422e135473e45b904c937878757c
+      internalID: 779152252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_266
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 92
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1361f270842d0864a8d460a66c4048ca
+      internalID: -217978439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_267
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 53
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 033d72fcc97c0e944bf46efb30954d3e
+      internalID: -558839125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_268
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 81
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 777bd6255f1580249a2f4b6fccf3e5dc
+      internalID: 1420356559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_269
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 77
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0acf9894b12d524887dffebf5158922
+      internalID: 1235456309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_270
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 60
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da5350f5ca95b8d4b94eac203763da72
+      internalID: 682303745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_271
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 72
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b3ede8534481fb4ea0a24bfe7b17eb3
+      internalID: 1765674779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_272
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 37
+        width: 4
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4cd6a8f7568ed745805fba01ebb13f2
+      internalID: -609561755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_273
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 41
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a99eaf8801608489efc58a2a25b79e
+      internalID: -2064241508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_274
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 30
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e25c51ff5407e84e9c6e53fe75ca332
+      internalID: 1341706297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_275
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 34
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6740feb94796d14da55d1e352d26230
+      internalID: -748975037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_276
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 55
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 028d8519bd9e7db48a518b138da2400c
+      internalID: 1577334899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_277
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 37
+        width: 5
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdbacb69af6c7964abda3fc21982e4d6
+      internalID: 596846706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_278
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 48
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c391f3c9a9d6354eb31ee54bf0fe5f9
+      internalID: 652294252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_279
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dc114e6d6c3e8c49945b40378714f82
+      internalID: -1611807508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_280
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 24
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e5189a3d7fc2844929458560ed7014
+      internalID: 1606236266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_281
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 16
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6471047adb0d51547abeb69d8a66cbfe
+      internalID: 1776876376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_282
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 34
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4150d344a8fc5447a726959b9382693
+      internalID: 23162551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_283
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 37
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d4bb4249736e14da6b43a31e81d9a1
+      internalID: 1857325875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_284
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 35
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226926882d0ad35469208ac4e6b44674
+      internalID: 679765544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_285
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 29
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166311c26ab56374281395f4bcdb0032
+      internalID: -1919357278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_286
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 25
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b9d20d57a65ebb428941b765958b3ba
+      internalID: -1277139416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_287
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984219ab15e168c4591dfbab19b6e8ac
+      internalID: -1571105956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_288
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 28
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5b0ee30a6df39a459d65dbb8d39e7dd
+      internalID: -1987687326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_289
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 27
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f190f74fd3a991d429f79b384965a9d1
+      internalID: 672638560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_290
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 28
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e33774492fd58a4597ce1f6a5d3f635
+      internalID: -121722051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_291
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 27
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7ed3af713fcbe468b6257709a5d151
+      internalID: 958348885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_292
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 16
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2475bcce84f64e4b9af36af1bc26433
+      internalID: 1458983729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_293
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 20
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a090685a349c604488f99a27294a0b72
+      internalID: 633365523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_294
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 24
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af88660c73b342c48b5fa38ffc943b6b
+      internalID: -1998096150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_295
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 22
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1b9fa9e07ac09542bfa5df701a2720e
+      internalID: 1641721164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_296
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 21
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85ffaa38f73c5944284b5fcb2119b9b5
+      internalID: -46171881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_297
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 16
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec95780a03ff3d41b8702a7934ec259
+      internalID: -2078369768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_298
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 18
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2038a3ad63bdb48ad5c91ff42a0dd5
+      internalID: -1483224153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_299
+      rect:
+        serializedVersion: 2
+        x: 2347
+        y: 22
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8302cc0b76f32244abfbad66e033574a
+      internalID: 789642619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_300
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 16
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62235be69443bff40b97f911237eff06
+      internalID: 561390717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_301
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 16
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a4935713fc5e044095dda5bec9c20dc
+      internalID: -600661585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_302
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 16
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0ea31c4c5edb574f968a43115301f7c
+      internalID: 1079556488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_303
+      rect:
+        serializedVersion: 2
+        x: 2361
+        y: 16
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f46ce5872d16b740bf3b9542c9087c7
+      internalID: -1220806103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cat-atlas-v4_304
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 16
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4af65e05d00e1742bcac85ce11881f9
+      internalID: -2037450782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6d8fa1d0e4e3b7447a976aa21bc34cb1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      cat-atlas-v4_0: -1235904827
+      cat-atlas-v4_1: -360910336
+      cat-atlas-v4_10: 2116212171
+      cat-atlas-v4_100: 1063906400
+      cat-atlas-v4_101: -1306361846
+      cat-atlas-v4_102: 639810413
+      cat-atlas-v4_103: -1345742545
+      cat-atlas-v4_104: 345483860
+      cat-atlas-v4_105: 1564154037
+      cat-atlas-v4_106: 666252415
+      cat-atlas-v4_107: 1271160180
+      cat-atlas-v4_108: 742258644
+      cat-atlas-v4_109: -188007749
+      cat-atlas-v4_11: 1415864451
+      cat-atlas-v4_110: 761375559
+      cat-atlas-v4_111: 716576398
+      cat-atlas-v4_112: -1158810159
+      cat-atlas-v4_113: -1331028744
+      cat-atlas-v4_114: -1316248682
+      cat-atlas-v4_115: 407372181
+      cat-atlas-v4_116: 1723036974
+      cat-atlas-v4_117: -2048062129
+      cat-atlas-v4_118: -153007703
+      cat-atlas-v4_119: -52318227
+      cat-atlas-v4_12: 449214482
+      cat-atlas-v4_120: 43084782
+      cat-atlas-v4_121: 1909709183
+      cat-atlas-v4_122: -250236257
+      cat-atlas-v4_123: -1939775698
+      cat-atlas-v4_124: 1987052827
+      cat-atlas-v4_125: -1053258073
+      cat-atlas-v4_126: 1559974647
+      cat-atlas-v4_127: 1304629161
+      cat-atlas-v4_128: 1029057610
+      cat-atlas-v4_129: -1139928063
+      cat-atlas-v4_13: -63454422
+      cat-atlas-v4_130: -682127388
+      cat-atlas-v4_131: -983382649
+      cat-atlas-v4_132: 1212258807
+      cat-atlas-v4_133: 21211744
+      cat-atlas-v4_134: 994801179
+      cat-atlas-v4_135: 683454307
+      cat-atlas-v4_136: 1206122678
+      cat-atlas-v4_137: -1740027987
+      cat-atlas-v4_138: 1822319774
+      cat-atlas-v4_139: -1672585952
+      cat-atlas-v4_14: -432685686
+      cat-atlas-v4_140: -1969572524
+      cat-atlas-v4_141: -379840867
+      cat-atlas-v4_142: -1797488168
+      cat-atlas-v4_143: -1244988483
+      cat-atlas-v4_144: 44142292
+      cat-atlas-v4_145: -593666967
+      cat-atlas-v4_146: 173644764
+      cat-atlas-v4_147: 2090379767
+      cat-atlas-v4_148: 628841238
+      cat-atlas-v4_149: -1364616420
+      cat-atlas-v4_15: -1839081494
+      cat-atlas-v4_150: -717676517
+      cat-atlas-v4_151: -107858360
+      cat-atlas-v4_152: 2071760013
+      cat-atlas-v4_153: 1541752992
+      cat-atlas-v4_154: -682979338
+      cat-atlas-v4_155: 2068927794
+      cat-atlas-v4_156: -1244573661
+      cat-atlas-v4_157: 889098219
+      cat-atlas-v4_158: 1968903666
+      cat-atlas-v4_159: 645258148
+      cat-atlas-v4_16: 847801910
+      cat-atlas-v4_160: 290756750
+      cat-atlas-v4_161: -1715589506
+      cat-atlas-v4_162: -1064542064
+      cat-atlas-v4_163: -1003851370
+      cat-atlas-v4_164: -1345685600
+      cat-atlas-v4_165: 130410743
+      cat-atlas-v4_166: -1669499016
+      cat-atlas-v4_167: 479607024
+      cat-atlas-v4_168: -771637801
+      cat-atlas-v4_169: 47416156
+      cat-atlas-v4_17: 997161841
+      cat-atlas-v4_170: -1335254770
+      cat-atlas-v4_171: -743640138
+      cat-atlas-v4_172: 1985122776
+      cat-atlas-v4_173: 1037030679
+      cat-atlas-v4_174: -193421028
+      cat-atlas-v4_175: 2122148652
+      cat-atlas-v4_176: 891788977
+      cat-atlas-v4_177: 62140131
+      cat-atlas-v4_178: -1306033277
+      cat-atlas-v4_179: -369669643
+      cat-atlas-v4_18: -1125215801
+      cat-atlas-v4_180: -1051060126
+      cat-atlas-v4_181: 2053839726
+      cat-atlas-v4_182: -456860853
+      cat-atlas-v4_183: 2057651231
+      cat-atlas-v4_184: 1735515623
+      cat-atlas-v4_185: 1195900498
+      cat-atlas-v4_186: 1310830486
+      cat-atlas-v4_187: -674903167
+      cat-atlas-v4_188: -167611980
+      cat-atlas-v4_189: 58329033
+      cat-atlas-v4_19: 565745998
+      cat-atlas-v4_190: 820808821
+      cat-atlas-v4_191: -1288341303
+      cat-atlas-v4_192: 698691958
+      cat-atlas-v4_193: 485439966
+      cat-atlas-v4_194: -2106179885
+      cat-atlas-v4_195: -147546991
+      cat-atlas-v4_196: -1570608378
+      cat-atlas-v4_197: -405730501
+      cat-atlas-v4_198: 1714054140
+      cat-atlas-v4_199: -466833311
+      cat-atlas-v4_2: 1666596589
+      cat-atlas-v4_20: 1433329300
+      cat-atlas-v4_200: -2100384779
+      cat-atlas-v4_201: -2146265077
+      cat-atlas-v4_202: 1723458600
+      cat-atlas-v4_203: -258116741
+      cat-atlas-v4_204: 1817597541
+      cat-atlas-v4_205: -417281191
+      cat-atlas-v4_206: -1293510748
+      cat-atlas-v4_207: -490788993
+      cat-atlas-v4_208: -563907443
+      cat-atlas-v4_209: -428295541
+      cat-atlas-v4_21: 889514390
+      cat-atlas-v4_210: -2128970486
+      cat-atlas-v4_211: -37991326
+      cat-atlas-v4_212: -1057106630
+      cat-atlas-v4_213: 581601910
+      cat-atlas-v4_214: 785575197
+      cat-atlas-v4_215: -1376502654
+      cat-atlas-v4_216: 502779256
+      cat-atlas-v4_217: -1686307302
+      cat-atlas-v4_218: -1462785484
+      cat-atlas-v4_219: -264262736
+      cat-atlas-v4_22: -267001041
+      cat-atlas-v4_220: -1224575830
+      cat-atlas-v4_221: 342197507
+      cat-atlas-v4_222: -2141705176
+      cat-atlas-v4_223: -1025611776
+      cat-atlas-v4_224: 851817697
+      cat-atlas-v4_225: 1323037856
+      cat-atlas-v4_226: -530084428
+      cat-atlas-v4_227: 501449822
+      cat-atlas-v4_228: -1425740574
+      cat-atlas-v4_229: 1908653567
+      cat-atlas-v4_23: -1975390246
+      cat-atlas-v4_230: -1004008386
+      cat-atlas-v4_231: 2112800925
+      cat-atlas-v4_232: 1072099634
+      cat-atlas-v4_233: 453803477
+      cat-atlas-v4_234: 603204580
+      cat-atlas-v4_235: -35089223
+      cat-atlas-v4_236: -1354966532
+      cat-atlas-v4_237: -1947470499
+      cat-atlas-v4_238: 1743246858
+      cat-atlas-v4_239: 661566744
+      cat-atlas-v4_24: -120879741
+      cat-atlas-v4_240: 52102226
+      cat-atlas-v4_241: 1903515031
+      cat-atlas-v4_242: -1318505384
+      cat-atlas-v4_243: -770859564
+      cat-atlas-v4_244: -1704490825
+      cat-atlas-v4_245: 1736717418
+      cat-atlas-v4_246: 1801277931
+      cat-atlas-v4_247: -1945677536
+      cat-atlas-v4_248: 1423338676
+      cat-atlas-v4_249: -1109805790
+      cat-atlas-v4_25: -1595974548
+      cat-atlas-v4_250: 137775564
+      cat-atlas-v4_251: 599089884
+      cat-atlas-v4_252: -2106231811
+      cat-atlas-v4_253: -486743181
+      cat-atlas-v4_254: -2052116052
+      cat-atlas-v4_255: 1746609457
+      cat-atlas-v4_256: -1896602876
+      cat-atlas-v4_257: -1919610316
+      cat-atlas-v4_258: 1423341543
+      cat-atlas-v4_259: -1702571886
+      cat-atlas-v4_26: 1786387381
+      cat-atlas-v4_260: 504347142
+      cat-atlas-v4_261: -2011389422
+      cat-atlas-v4_262: 858118469
+      cat-atlas-v4_263: -331683533
+      cat-atlas-v4_264: 909091064
+      cat-atlas-v4_265: 779152252
+      cat-atlas-v4_266: -217978439
+      cat-atlas-v4_267: -558839125
+      cat-atlas-v4_268: 1420356559
+      cat-atlas-v4_269: 1235456309
+      cat-atlas-v4_27: -606810945
+      cat-atlas-v4_270: 682303745
+      cat-atlas-v4_271: 1765674779
+      cat-atlas-v4_272: -609561755
+      cat-atlas-v4_273: -2064241508
+      cat-atlas-v4_274: 1341706297
+      cat-atlas-v4_275: -748975037
+      cat-atlas-v4_276: 1577334899
+      cat-atlas-v4_277: 596846706
+      cat-atlas-v4_278: 652294252
+      cat-atlas-v4_279: -1611807508
+      cat-atlas-v4_28: -781497879
+      cat-atlas-v4_280: 1606236266
+      cat-atlas-v4_281: 1776876376
+      cat-atlas-v4_282: 23162551
+      cat-atlas-v4_283: 1857325875
+      cat-atlas-v4_284: 679765544
+      cat-atlas-v4_285: -1919357278
+      cat-atlas-v4_286: -1277139416
+      cat-atlas-v4_287: -1571105956
+      cat-atlas-v4_288: -1987687326
+      cat-atlas-v4_289: 672638560
+      cat-atlas-v4_29: 1042656882
+      cat-atlas-v4_290: -121722051
+      cat-atlas-v4_291: 958348885
+      cat-atlas-v4_292: 1458983729
+      cat-atlas-v4_293: 633365523
+      cat-atlas-v4_294: -1998096150
+      cat-atlas-v4_295: 1641721164
+      cat-atlas-v4_296: -46171881
+      cat-atlas-v4_297: -2078369768
+      cat-atlas-v4_298: -1483224153
+      cat-atlas-v4_299: 789642619
+      cat-atlas-v4_3: -486139804
+      cat-atlas-v4_30: 1818996555
+      cat-atlas-v4_300: 561390717
+      cat-atlas-v4_301: -600661585
+      cat-atlas-v4_302: 1079556488
+      cat-atlas-v4_303: -1220806103
+      cat-atlas-v4_304: -2037450782
+      cat-atlas-v4_31: 1181698680
+      cat-atlas-v4_32: -2004835190
+      cat-atlas-v4_33: -719911951
+      cat-atlas-v4_34: -952725815
+      cat-atlas-v4_35: -1588828518
+      cat-atlas-v4_36: -341337761
+      cat-atlas-v4_37: -1773136955
+      cat-atlas-v4_38: -643015020
+      cat-atlas-v4_39: 749311177
+      cat-atlas-v4_4: -588552126
+      cat-atlas-v4_40: 762541252
+      cat-atlas-v4_41: 1959388003
+      cat-atlas-v4_42: -289620152
+      cat-atlas-v4_43: -596129363
+      cat-atlas-v4_44: 1474020495
+      cat-atlas-v4_45: 982342956
+      cat-atlas-v4_46: 1972902918
+      cat-atlas-v4_47: 705151813
+      cat-atlas-v4_48: -1962978555
+      cat-atlas-v4_49: 682994711
+      cat-atlas-v4_5: 1459491545
+      cat-atlas-v4_50: 530337433
+      cat-atlas-v4_51: -566498445
+      cat-atlas-v4_52: -2120729876
+      cat-atlas-v4_53: 1798282737
+      cat-atlas-v4_54: 2075776841
+      cat-atlas-v4_55: 1564526605
+      cat-atlas-v4_56: -1760222037
+      cat-atlas-v4_57: -782811538
+      cat-atlas-v4_58: -987524052
+      cat-atlas-v4_59: 38082721
+      cat-atlas-v4_6: 1262695298
+      cat-atlas-v4_60: -1495518309
+      cat-atlas-v4_61: -2016532600
+      cat-atlas-v4_62: 254645525
+      cat-atlas-v4_63: 1906584230
+      cat-atlas-v4_64: -137392104
+      cat-atlas-v4_65: -2020825868
+      cat-atlas-v4_66: -1051731646
+      cat-atlas-v4_67: 1083841148
+      cat-atlas-v4_68: -1711664599
+      cat-atlas-v4_69: 1663647263
+      cat-atlas-v4_7: 1579791652
+      cat-atlas-v4_70: 523849883
+      cat-atlas-v4_71: -1856682591
+      cat-atlas-v4_72: 1479682312
+      cat-atlas-v4_73: 240612395
+      cat-atlas-v4_74: -201145354
+      cat-atlas-v4_75: -1376512443
+      cat-atlas-v4_76: -1599006670
+      cat-atlas-v4_77: -762751523
+      cat-atlas-v4_78: -1676106122
+      cat-atlas-v4_79: -199453687
+      cat-atlas-v4_8: 1547768493
+      cat-atlas-v4_80: -516739797
+      cat-atlas-v4_81: 57471885
+      cat-atlas-v4_82: 1072306258
+      cat-atlas-v4_83: 1821666271
+      cat-atlas-v4_84: 1677188985
+      cat-atlas-v4_85: 424709194
+      cat-atlas-v4_86: -1232260382
+      cat-atlas-v4_87: -1185547182
+      cat-atlas-v4_88: -613465694
+      cat-atlas-v4_89: -1408698127
+      cat-atlas-v4_9: -730569624
+      cat-atlas-v4_90: -1934997369
+      cat-atlas-v4_91: -1895646751
+      cat-atlas-v4_92: 1246623364
+      cat-atlas-v4_93: -1380113222
+      cat-atlas-v4_94: -518075298
+      cat-atlas-v4_95: 256535411
+      cat-atlas-v4_96: 2095964665
+      cat-atlas-v4_97: -1130608972
+      cat-atlas-v4_98: 234033365
+      cat-atlas-v4_99: -828034627
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

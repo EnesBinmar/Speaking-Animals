@@ -13,11 +13,11 @@ public class MicAvatar : MonoBehaviour
     public Vector3 halfScale = new Vector3(1.5f, 0.4f, 1f);
     public Vector3 openScale = new Vector3(1.5f, 0.9f, 1f);
 
-    public float girlPitch = 1.35f;
-    public float boyPitch = 1.15f;
+    public float girlPitch = 1.65f;
+    public float boyPitch = 1.45f;
     public float gain = 20f;
 
-    public float gateThreshold = 0.02f;
+    public float gateThreshold = 0.01f;
     public float gateSmooth = 12f;
 
     AudioSource src;
@@ -25,19 +25,22 @@ public class MicAvatar : MonoBehaviour
     float smooth;
     float gateVol = 0f;
     bool avatarOn = true;
+    public float Level { get { return smooth; } }
+    public bool Speaking { get; private set; }
+
     CharacterFace face;
 
     void Start()
     {
         src = GetComponent<AudioSource>();
         src.loop = true;
+        src.volume = 0f;
         src.clip = Microphone.Start(null, true, 1, 44100);
         while (Microphone.GetPosition(null) <= 0) { }
         src.Play();
         SetPitch(girlPitch);
     }
 
-    // Seviyeyi doğrudan mikrofon kaydından ölçer (volume'dan etkilenmez)
     float GetMicLevel()
     {
         int start = Microphone.GetPosition(null) - micBuf.Length;
@@ -52,12 +55,13 @@ public class MicAvatar : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Alpha1)) { avatarOn = true; SetPitch(girlPitch); Show(true); }
         if (Input.GetKeyDown(KeyCode.Alpha2)) { avatarOn = true; SetPitch(boyPitch); Show(true); }
-        if (Input.GetKeyDown(KeyCode.Escape)) { avatarOn = false; SetPitch(1f); Show(false); src.volume = 1f; } // ACİL ÇIKIŞ
+        if (Input.GetKeyDown(KeyCode.Escape)) { avatarOn = false; SetPitch(1f); Show(false); src.volume = 1f; }
 
         if (!avatarOn) return;
 
         float level = GetMicLevel();
         bool isOpen = level > gateThreshold;
+        Speaking = isOpen;
 
         gateVol = Mathf.MoveTowards(gateVol, isOpen ? 1f : 0f, gateSmooth * Time.deltaTime);
         src.volume = gateVol;
@@ -84,10 +88,25 @@ public class MicAvatar : MonoBehaviour
     {
         dogVisual = character;
         face = character.GetComponent<CharacterFace>();
+        mouth = null;
         var m = character.transform.Find("Mouth");
         if (m != null) mouth = m.GetComponent<SpriteRenderer>();
     }
-    void SetPitch(float p) { mixer.SetFloat("VoicePitch", p); }
 
-    void Show(bool on) { dogVisual.SetActive(on); }
+    public void PauseForSelection()
+    {
+        if (src != null) src.volume = 0f;
+        gateVol = 0f;
+        enabled = false;
+    }
+
+    public void ResumeAvatar()
+    {
+        avatarOn = true;
+        SetPitch(girlPitch);
+        enabled = true;
+    }
+
+    void SetPitch(float p) { mixer.SetFloat("VoicePitch", p); }
+    void Show(bool on) { if (dogVisual != null) dogVisual.SetActive(on); }
 }
